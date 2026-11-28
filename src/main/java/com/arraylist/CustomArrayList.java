@@ -99,6 +99,5 @@ public class CustomArrayList {
         list.remove(7);
 
         list.display();
-        System.out.println(list.getSize());
     }
 }
